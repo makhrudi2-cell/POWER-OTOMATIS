@@ -1,5 +1,5 @@
 import { app, ipcMain, Notification, type BrowserWindow, type IpcMainInvokeEvent } from 'electron';
-import type { BackendResponse, PersistentTimerInput } from '../types/windows';
+import type { BackendResponse, PersistentTimerInput } from './types/windows';
 import {
   exportConfigBackupDialog,
   importConfigBackupDialog,

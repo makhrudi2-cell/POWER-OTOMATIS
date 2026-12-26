@@ -6,7 +6,7 @@ import type {
   ValidatedPowerOptions,
   WakeMode,
   WakeScheduleInput,
-} from '../types/windows';
+} from './types/windows';
 
 const VALID_ACTIONS = new Set<PowerActionType>(['shutdown', 'restart', 'sleep', 'hibernate']);
 const VALID_FREQUENCIES = new Set<ScheduleFrequency>(['daily', 'once', 'weekdays', 'weekends']);

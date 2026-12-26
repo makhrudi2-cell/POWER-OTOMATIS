@@ -1,7 +1,7 @@
 import { app, dialog } from 'electron';
 import fs from 'node:fs/promises';
 import path from 'node:path';
-import type { AppConfigSnapshot, BackendResponse } from '../types/windows';
+import type { AppConfigSnapshot, BackendResponse } from './types/windows';
 import { validateBackupSnapshot } from './validation';
 
 const CONFIG_FILENAME = 'smart-power-manager-config.json';

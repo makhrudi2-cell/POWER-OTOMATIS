@@ -1,6 +1,6 @@
 import { app, BrowserWindow, Menu, nativeImage, Tray } from 'electron';
 import path from 'node:path';
-import { registerPowerIpcHandlers } from './services/ipcHandlers';
+import { registerPowerIpcHandlers } from './ipcHandlers';
 
 let mainWindow: BrowserWindow | null = null;
 let tray: Tray | null = null;

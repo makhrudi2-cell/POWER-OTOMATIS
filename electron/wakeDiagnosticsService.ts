@@ -1,7 +1,7 @@
 import type {
   BackendResponse,
   WakeDiagnosticsReport,
-} from '../types/windows';
+} from './types/windows';
 import { runAllowedWindowsCommand } from './commandRunner';
 
 /**

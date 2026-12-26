@@ -24,7 +24,7 @@ jobs:
           ELECTRON_BUILD: "true"
         run: |
           npm run build
-          node scripts/build-electron.mjs
+          node build-electron.mjs
 
       - name: Package NSIS installer
         run: npx electron-builder --win nsis --x64

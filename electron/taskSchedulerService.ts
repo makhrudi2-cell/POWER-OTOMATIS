@@ -5,7 +5,7 @@ import type {
   ShutdownScheduleInput,
   WakeScheduleInput,
   WeeklyRuleInput,
-} from '../types/windows';
+} from './types/windows';
 import {
   encodePowerShellScript,
   runAllowedWindowsCommand,

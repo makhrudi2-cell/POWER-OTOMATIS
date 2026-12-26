@@ -1,4 +1,4 @@
-import type { BackendResponse, PowerActionType } from '../types/windows';
+import type { BackendResponse, PowerActionType } from './types/windows';
 import {
   encodePowerShellScript,
   runAllowedWindowsCommand,
